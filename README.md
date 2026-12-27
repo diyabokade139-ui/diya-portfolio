@@ -66,7 +66,7 @@ diya-portfolio/
 
 - **GitHub:** [diyabokade139-ui](https://github.com/diyabokade139-ui)
 - **Portfolio Repository:** [diya-portfolio](https://github.com/diyabokade139-ui/diya-portfolio)
-- **LinkedIn:** [Add Your LinkedIn Profile URL]
+- **LinkedIn :** https://www.linkedin.com/in/diya-bokade-15334b437
 
 ## 🎯 Career Objective
 
